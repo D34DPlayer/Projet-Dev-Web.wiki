@@ -7,3 +7,7 @@ L’objectif du projet est d’offrir une interface web pour une boucherie, perm
 ![Maquette liste produits](https://github.com/D34DPlayer/Projet-Dev-Web/blob/main/images/maquette-liste-produits.png)
 ### Page détaillée d'un produit
 ![Maquette détails produit](https://github.com/D34DPlayer/Projet-Dev-Web/blob/main/images/maquette-detail-produit.png)
+### Panneau admin
+![Maquette panneau administration](https://github.com/D34DPlayer/Projet-Dev-Web/blob/main/images/maquette-panneau-admin.png)
+### Liste produits admin
+![Maquette liste produits administration](https://github.com/D34DPlayer/Projet-Dev-Web/blob/main/images/maquette-liste-produits-admin.png)
