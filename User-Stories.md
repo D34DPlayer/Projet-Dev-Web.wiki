@@ -13,4 +13,6 @@
 8. [Heures d'ouverture](/D34DPlayer/Projet-Dev-Web/issues/8)
 9. [Informations de contact](/D34DPlayer/Projet-Dev-Web/issues/9)
 10. [Modifier informations de contact](/D34DPlayer/Projet-Dev-Web/issues/6)
-11. [Prévisualisation Google Maps](/D34DPlayer/Projet-Dev-Web/issues/10)
+11. [Newsletter](/D34DPlayer/Projet-Dev-Web/issues/13)
+12. [Newsletter automatisée](/D34DPlayer/Projet-Dev-Web/issues/14)
+13. [Prévisualisation Google Maps](/D34DPlayer/Projet-Dev-Web/issues/10)
