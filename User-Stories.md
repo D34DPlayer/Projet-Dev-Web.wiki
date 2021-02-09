@@ -18,3 +18,4 @@
 13. [Newsletter](/D34DPlayer/Projet-Dev-Web/issues/13)
 14. [Newsletter automatisée](/D34DPlayer/Projet-Dev-Web/issues/14)
 15. [Prévisualisation Google Maps](/D34DPlayer/Projet-Dev-Web/issues/10)
+16. [Cookies](/D34DPlayer/Projet-Dev-Web/issues/17)
