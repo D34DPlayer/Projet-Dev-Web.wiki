@@ -21,7 +21,7 @@ Vidéo présentation : TODO
 - [Diagramme UML](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-UML)
 - [Diagramme DB](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-DB)
 - [Comment installer](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Comment-installer)
-- [Utilisation GitHub](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/utilisation-GitHub)
+- [Utilisation GitHub](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Utilisation-GitHub)
 - [Testing](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing)
 - [Sécurité](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Securite)
 - [Travail en équipe](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Travail-en-equipe)
