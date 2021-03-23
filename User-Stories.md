@@ -4,12 +4,12 @@
 - Clients
 ## User Stories triées
 1. [Serveur web](/D34DPlayer/Projet-Dev-Web/issues/11)
-2. [Ajouter un produit](/D34DPlayer/Projet-Dev-Web/issues/1)
-3. [Liste des produits](/D34DPlayer/Projet-Dev-Web/issues/7)
+2. [Ajouter un produit](/D34DPlayer/Projet-Dev-Web/issues/1) (US Personnelle Carlos)
+3. [Liste des produits](/D34DPlayer/Projet-Dev-Web/issues/7) (US Personnelle Mikaël)
 4. [Affichage détaillé d'un produit](/D34DPlayer/Projet-Dev-Web/issues/16)
-5. [Supprimer un produit](/D34DPlayer/Projet-Dev-Web/issues/3)
+5. [Supprimer un produit](/D34DPlayer/Projet-Dev-Web/issues/3) (US Personnelle Cyril)
 6. [Modifier un produit](/D34DPlayer/Projet-Dev-Web/issues/2)
-7. [Visibilité produit](/D34DPlayer/Projet-Dev-Web/issues/4)
+7. [Visibilité produit](/D34DPlayer/Projet-Dev-Web/issues/4) (US Personnelle Mathieu)
 8. [Commande](/D34DPlayer/Projet-Dev-Web/issues/28)
 9. [Login admin](/D34DPlayer/Projet-Dev-Web/issues/15)
 10. [Produit de la semaine](/D34DPlayer/Projet-Dev-Web/issues/5)
