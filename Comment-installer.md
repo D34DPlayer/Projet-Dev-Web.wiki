@@ -13,7 +13,6 @@ Pour mettre en place l'environnement de développement de zéro :
 2. Créer un .env avec le .env.example (`cp .env.example .env`) et y changer les valeurs avec celles de l'environnement, les variables sont les suivantes :
     - DB_NAME, DB_USER et DB_PASS : Identifiants de la db postgres
     - WEB_PORT : Le port sur lequel on pourra atteindre le site dans le hôte
-    - FLASK_ENV : Nom de domain pour atteindre le site
     - SECRET_KEY : Clé utilisée pour crypter les JWT (`openssl rand -hex 32` pour générer une nouvelle)
 
 3. Maintenant faut créer les images, pour ça suffit de lancer `docker-compose -p devweb build`, le `-p devweb` donne un nom au projet, ça peut être changé mais ça doit rester consistant.
