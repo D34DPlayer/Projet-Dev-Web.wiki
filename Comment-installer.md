@@ -4,6 +4,7 @@ Des images docker sont utilisées pour les différents micro services, ceci pour
 - Docker
 - docker-compose
 - git ou le zip avec les fichiers du repository
+- node, seulement en developpement
 
 # Développement
 Pour mettre en place l'environnement de développement de zéro :
@@ -18,9 +19,11 @@ Pour mettre en place l'environnement de développement de zéro :
 3. Maintenant faut créer les images, pour ça suffit de lancer `docker-compose -p devweb build`, le `-p devweb` donne un nom au projet, ça peut être changé mais ça doit rester consistant.
 Le build prend un petit temps la première fois, mais il ne faudra le faire que une seule fois en développement.
 
-4. Maintenant pour tout lancer, `docker-compose p devweb up -d`, avec le même `-p` que l'étape précédente.
+4. Vu qu'en développement, nos images utilisent les fichiers dans notre hôte pour l'hot reload, il faut installer les modules node pour le frontend avec `cd web && npm i`
 
-5. Pour arrêter les services suffit de faire `docker-compose p devweb down` et refaire l'étape 4 pour les relancer.
+5. Maintenant pour tout lancer, dans le dossier principal, `docker-compose p devweb up -d`, avec le même `-p` que l'étape précédente.
+
+6. Pour arrêter les services suffit de faire `docker-compose p devweb down` et refaire l'étape 5 pour les relancer.
 
 ## DB
 Avec une nouvelle db, il faut mettre en place les tables et ajouter un utilisateur admin (il faut que les services soit en execution) : 
@@ -29,4 +32,4 @@ Avec une nouvelle db, il faut mettre en place les tables et ajouter un utilisate
 2. `docker-compose -p devweb exec db psql -U $DB_USER $DB_NAME -c "INSERT INTO users (userna      me, email, hashed_password) VALUES ('admin', 'admin@boucherie.tk', '$2b$12$FmDC      DxROtlOb8vNdYSf0nOcoKv67ez1q2w4mWC.DeOSnm5JwpdpbW');""`, ici il faut remplacer les $... avec les valeurs du .env, postgres pour les deux par défaut. Ceci crée un user `admin` avec le mdp `superpassword`.
 
 # Production
-En production faut juste modifier un peu les différentes commandes `docker-compose` pour désactiver les aides de développement, partout ou il y a un `docker-compose` suffit de l'échanger par un `docker-compose -f docker-compose.prod.yml`.
+En production faut juste sauter l'étape 4 et modifier un peu les différentes commandes `docker-compose` pour désactiver les aides de développement, partout ou il y a un `docker-compose` suffit de l'échanger par un `docker-compose -f docker-compose.prod.yml`.
