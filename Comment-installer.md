@@ -22,5 +22,11 @@ Le build prend un petit temps la première fois, mais il ne faudra le faire que 
 
 5. Pour arrêter les services suffit de faire `docker-compose p devweb down` et refaire l'étape 4 pour les relancer.
 
-# Développement
+## DB
+Avec une nouvelle db, il faut mettre en place les tables et ajouter un utilisateur admin : 
+
+1. `docker-compose -p devweb run api alembic upgrade head`, crée les tables en fonction de l'ORM api.
+2. `docker-compose -p devweb run db psql -U $DB_USER $DB_NAME -c "INSERT INTO users (username, email, hashed_password) VALUES ('admin', 'admin@boucherie.tk', '$2b$12$FmDCDxROtlOb8vNdYSf0nOcoKv67ez1q2w4mWC.DeOSnm5JwpdpbW');"`, ici il faut remplacer les $... avec les valeurs du .env, postgres pour les deux par défaut. Ceci crée un user `admin` avec le mdp `superpassword`.
+
+# Production
 En production faut juste modifier un peu les différentes commandes `docker-compose` pour désactiver les aides de développement, partout ou il y a un `docker-compose` suffit de l'échanger par un `docker-compose -f docker-compose.prod.yml`.
