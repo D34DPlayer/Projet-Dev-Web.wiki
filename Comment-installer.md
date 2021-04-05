@@ -4,7 +4,6 @@ Des images docker sont utilisées pour les différents micro services, ceci pour
 - Docker
 - docker-compose
 - git ou le zip avec les fichiers du repository
-- node, seulement en developpement
 
 # Développement
 Pour mettre en place l'environnement de développement de zéro :
@@ -14,16 +13,15 @@ Pour mettre en place l'environnement de développement de zéro :
 2. Créer un .env avec le .env.example (`cp .env.example .env`) et y changer les valeurs avec celles de l'environnement, les variables sont les suivantes :
     - DB_NAME, DB_USER et DB_PASS : Identifiants de la db postgres
     - WEB_PORT : Le port sur lequel on pourra atteindre le site dans le hôte
+    - WEB_PORT_HTTP : Le port sur lequel on pourra atteindre le site en http dans le hôte
     - SECRET_KEY : Clé utilisée pour crypter les JWT (`openssl rand -hex 32` pour générer une nouvelle)
 
 3. Maintenant faut créer les images, pour ça suffit de lancer `docker-compose -p devweb build`, le `-p devweb` donne un nom au projet, ça peut être changé mais ça doit rester consistant.
 Le build prend un petit temps la première fois, mais il ne faudra le faire que une seule fois en développement.
 
-4. Vu qu'en développement, nos images utilisent les fichiers dans notre hôte pour l'hot reload, il faut installer les modules node pour le frontend avec `cd web && npm i`
+4. Maintenant pour tout lancer, dans le dossier principal, `docker-compose p devweb up -d`, avec le même `-p` que l'étape précédente.
 
-5. Maintenant pour tout lancer, dans le dossier principal, `docker-compose p devweb up -d`, avec le même `-p` que l'étape précédente.
-
-6. Pour arrêter les services suffit de faire `docker-compose p devweb down` et refaire l'étape 5 pour les relancer.
+5. Pour arrêter les services suffit de faire `docker-compose p devweb down` et refaire l'étape 4 pour les relancer.
 
 ## DB
 Avec une nouvelle db, il faut mettre en place les tables et ajouter un utilisateur admin (il faut que les services soit en execution) : 
