@@ -32,3 +32,13 @@ Vidéo présentation : TODO
 ## Réferences utilisées
 
 - [Utilisation de FastAPI avec une base de donées et docker](https://ahmed-nafies.medium.com/fastapi-with-sqlalchemy-postgresql-and-alembic-and-of-course-docker-f2b7411ee396)
+- [Alembic](https://alembic.sqlalchemy.org/en/latest/)
+- [Bootstrap-vue (icones)](https://bootstrap-vue.org/docs/icons)
+- [Bootstrap-vue](https://bootstrap-vue.org/docs/components/)
+- [Databases](https://www.encode.io/databases/)
+- [Fastapi test unitaires](https://fastapi.tiangolo.com/tutorial/testing/)
+- [Fastapi](https://fastapi.tiangolo.com/)
+- [Pydantic](https://pydantic-docs.helpmanual.io/)
+- [Sqlalchemy](https://www.sqlalchemy.org/library.html#tutorials)
+- [Vue-loader](https://vue-loader.vuejs.org/#what-is-vue-loader)
+- [VueJS](https://vuejs.org/v2/guide/)
