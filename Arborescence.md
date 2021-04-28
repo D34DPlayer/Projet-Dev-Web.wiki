@@ -1,6 +1,6 @@
 Le dossier principal contient les fichiers concernant le repository mais pas directement le code, càd la licence, le readme le gitignore et les images pour le wiki.
 À part ça, un dossier est dédié à chacun des services nécessaires pour le projet :
-- web (Flask, interface frontend)
+- [web](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Arborescence#web) (Flask, interface frontend)
 - api (FastAPI, api backend)
 - caddy (caddy, reverse proxy)
 Et finalement on trouve les fichiers docker-compose, pour pouvoir mettre en place ces services en une seule commande et de façon consistante sur tous les environnements.
