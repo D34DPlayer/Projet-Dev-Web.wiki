@@ -25,6 +25,11 @@
 * [Outils utilisés](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Utilisation-GitHub#outils-utilis%C3%A9s)
 * [Workflow](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Utilisation-GitHub#workflow)
 
+# Testing
+* [Backend](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing#backend)
+* [Frontend](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing#frontend)
+* [Automatisation](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing#automatisation)
+
 # Réference
 * [Réferences utilisées](https://github.com/D34DPlayer/Projet-Dev-Web/wiki#r%C3%A9ferences-utilis%C3%A9es)
 
