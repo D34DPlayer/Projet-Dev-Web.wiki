@@ -8,7 +8,8 @@
 # Technologies
 * [Front end](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilis%C3%A9es#frontend)
 * [Back end](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilis%C3%A9es#backend)
-* [Diagramme de CLasses](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-UML)
+* [Docker](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Docker)
+* [Diagramme de Classes](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-UML)
 * [Base de Donnée](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilis%C3%A9es#postgresql)
 * [API Rest](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilis%C3%A9es#fastapi)
 * [Organisation API](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Organisation-API)
