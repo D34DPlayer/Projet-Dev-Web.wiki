@@ -1,0 +1,1 @@
+Notre site n'enregistre aucune donnée des utilisateurs
