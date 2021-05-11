@@ -23,7 +23,7 @@ Nous avons 3 possibilité pour héberger le site web:
 ### inconvenient:
 - facturer pour la base de donnée 
 
-Nous allons choisir le vps pour sa simplicité de maintenance et pour c'est autre avantage.
+Nous allons choisir le vps pour sa simplicité de maintenance, mais aussi pour la garantis des ressource et des performances.
 
 ***
 source:
