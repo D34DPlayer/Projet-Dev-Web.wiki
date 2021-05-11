@@ -1,14 +1,14 @@
-## securite serveur
-https actif 
-let's encrypt (outils pour fournir le https)
+## sécurité serveur
+- https actif 
+- let's encrypt (outils pour fournir le https)
+- firewall
 
 
 
+## sécurité logicielle
+- sql alchimi pour crée nos requête sql cela vas sanitiser nos requête sql.
+- pour éviter le xss on as une cors Policy mis en place. (dans fastapi par default)
 
-## securite logicielle
-sql alchimi pour cree nos requete sql cela vas sanitiser nos requet sql.
-pour eviter le xss on as une cors policy mis en place. (dans fastapi par default)
 
-
-## securite DB
-non accessible depuis l exterieur seulement accessible au container docker api qui lui sont connectée
+## sécurité DB
+- non accessible depuis l extérieur seulement accessible au container docker api qui lui sont connectée
