@@ -24,7 +24,7 @@ Vidéo présentation : TODO
 - [Comment installer](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Comment-installer)
 - [Utilisation GitHub](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Utilisation-GitHub)
 - [Testing](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing)
-- [Sécurité](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Securite)
+- [Sécurité](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/S%C3%A9curit%C3%A9)
 - [Travail en équipe](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Travail-en-equipe)
 - [Cadre légal](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Cadre-legal)
 
