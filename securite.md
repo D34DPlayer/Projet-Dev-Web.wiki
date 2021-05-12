@@ -10,12 +10,12 @@ https://www.immuniweb.com/websec/boucherie.tk/Tb1YmP8e/
 
 
 ## sécurité logicielle
-- sql alchimi pour crée nos requête sql cela vas sanitiser nos requête sql.
+- sql alchimy satanise nos requêtes sql.
 - pour éviter le xss on as une cors Policy mis en place. (dans fastapi par default)
 
 
 ## sécurité DB
-- non accessible depuis l extérieur seulement accessible au container docker api qui lui sont connectée
+- non accessible depuis l'extérieur, et la db est seulement accessible depuis le container api.
 
 ## Bonus: Compromettre le système d'un autre groupe
 
