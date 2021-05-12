@@ -19,7 +19,7 @@ https://www.immuniweb.com/websec/boucherie.tk/Tb1YmP8e/
 ## sécurité logicielle
 - sql alchimy satanise nos requêtes sql.
 - pour éviter le XSS on a une CORS Policy mise en place. (dans FastAPI par défaut)
-- rate limit sur l'API. Par défaut 60 requêtes par minutes
+- rate limit sur l'API. Par défaut 60 requêtes par minute.
 
 
 ## sécurité DB
