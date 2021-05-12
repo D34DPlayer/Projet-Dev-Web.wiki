@@ -26,7 +26,7 @@ Vidéo présentation : TODO
 - [Testing](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing)
 - [Sécurité](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/S%C3%A9curit%C3%A9)
 - [Travail en équipe](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Travail-en-equipe)
-- [Cadre légal](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Cadre-legal)
+- [Cadre légal](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/point-de-vue-legal)
 
 
 ## Réferences utilisées
