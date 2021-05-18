@@ -15,7 +15,6 @@ https://www.immuniweb.com/websec/boucherie.tk/Tb1YmP8e/
 - firewall
 
 
-
 ## sécurité logicielle
 - sql alchimy satanise nos requêtes sql.
 - pour éviter le XSS on a une CORS Policy mise en place. (dans FastAPI par défaut)
@@ -24,6 +23,25 @@ https://www.immuniweb.com/websec/boucherie.tk/Tb1YmP8e/
 
 ## sécurité DB
 - non accessible depuis l'extérieur, et la db est seulement accessible depuis le container api.
+
+## Type de vulnérabilité.
+#### SQL INJECTIONS
+L'injection SQL est un type de vulnérabilité de sécurité d'application Web dans laquelle un attaquant tente d'utiliser le code d'application pour accéder ou corrompre le contenu de la base de données.
+
+#### SCRIPTS CROSS SITE (XSS)
+Les scripts intersites (XSS) ciblent les utilisateurs d'une application en injectant du code, généralement un script côté client tel que JavaScript, dans la sortie d'une application Web. Le concept de XSS est de manipuler les scripts côté client d'une application Web pour qu'ils s'exécutent de la manière souhaitée par l'attaquant. XSS permet aux attaquants d'exécuter des scripts dans le navigateur de la victime qui peuvent détourner les sessions des utilisateurs, dégrader les sites Web ou rediriger l'utilisateur vers des sites malveillants.
+
+#### BROKEN AUTHENTICATION & SESSION MANAGEMENT
+Broken authentication and session management englobent plusieurs problèmes de sécurité, tous liés au maintien de l'identité d'un utilisateur. Si les informations d'authentification et les identifiants de session ne sont pas protégés à tout moment, un attaquant peut détourner une session active et prendre l'identité d'un utilisateur.
+
+#### INSECURE DIRECT OBJECT REFERENCES
+Insecure direct object reference se produit lorsqu'une application Web expose une référence à un objet d'implémentation interne. Les objets d'implémentation internes comprennent des fichiers, des enregistrements de base de données, des répertoires et des clés de base de données. Lorsqu'une application expose une référence à l'un de ces objets dans une URL, les pirates peuvent la manipuler pour accéder aux données personnelles d'un utilisateur.
+
+#### SECURITY MISCONFIGURATION
+Une mauvaise configuration de sécurité englobe plusieurs types de vulnérabilités toutes centrées sur un manque de maintenance ou un manque d'attention à la configuration de l'application Web. Une configuration sécurisée doit être définie et déployée pour l'application, les frameworks, le serveur d'applications, le serveur Web, le serveur de base de données et la plate-forme. Une mauvaise configuration de la sécurité permet aux pirates d'accéder à des données ou à des fonctionnalités privées et peut entraîner une compromission complète du système.
+
+#### CROSS-SITE REQUEST FORGERY (CSRF)
+La falsification de requête intersite (CSRF) est une attaque malveillante dans laquelle un utilisateur est amené à effectuer une action qu'il n'avait pas l'intention de faire. Un site Web tiers enverra une demande à une application Web contre laquelle un utilisateur est déjà authentifié (par exemple, sa banque). L'attaquant peut alors accéder aux fonctionnalités via le navigateur déjà authentifié de la victime. Les cibles incluent les applications Web telles que les médias sociaux, les clients de messagerie de navigateur, les services bancaires en ligne et les interfaces Web pour les périphériques réseau.
 
 ## Bonus: Compromettre le système d'un autre groupe
 
