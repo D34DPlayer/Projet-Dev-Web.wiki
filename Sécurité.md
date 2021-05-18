@@ -33,6 +33,7 @@ L'injection SQL est un type de vulnérabilité de sécurité d'application Web d
 le code d'application pour accéder ou corrompre le contenu de la base de données.
 
 ##### Contre mesure:
+
 Nous utilisons un ORM (sql alchemy) qui s'occupe de empécher les injections SQL.
 
 #### SCRIPTS CROSS SITE (XSS):
@@ -44,14 +45,20 @@ attaquants d'exécuter des scripts dans le navigateur de la victime qui peuvent 
 dégrader les sites Web ou rediriger l'utilisateur vers des sites malveillants.
 
 ##### Contre mesure:
-Nous utilisons vue qui permet d'empêcher car vue vas sanitiser les 
 
+Nous utilisons VUE qui permet d'empêcher le script cross site car il "sanitize" l'entre de l'utilisateur.
 
 #### BROKEN AUTHENTICATION & SESSION MANAGEMENT:
 
 Broken authentication and session management englobent plusieurs problèmes de sécurité, tous liés au maintien de
 l'identité d'un utilisateur. Si les informations d'authentification et les identifiants de session ne sont pas protégés
 à tout moment, un attaquant peut détourner une session active et prendre l'identité d'un utilisateur.
+
+##### Contre mesure:
+
+Mettre en place des règles pour avoir des mots de passe fort (chiffre, majuscule, minuscule, caractères spéciaux,
+minimum 10 caractères). Enregistrement des mots de passe hashés avec bcript. Les identifiants de sessions ne sont pas
+exposés dans l'url. Les identifiants et mots de passe sont envoyés avec https.
 
 #### INSECURE DIRECT OBJECT REFERENCES:
 
@@ -60,13 +67,11 @@ interne. Les objets d'implémentation internes comprennent des fichiers, des enr
 répertoires et des clés de base de données. Lorsqu'une application expose une référence à l'un de ces objets dans une
 URL, les pirates peuvent la manipuler pour accéder aux données personnelles d'un utilisateur.
 
-#### SECURITY MISCONFIGURATION:
-
-Une mauvaise configuration de sécurité englobe plusieurs types de vulnérabilités toutes centrées sur un manque de
-maintenance ou un manque d'attention à la configuration de l'application Web. Une configuration sécurisée doit être
-définie et déployée pour l'application, les frameworks, le serveur d'applications, le serveur Web, le serveur de base de
-données et la plate-forme. Une mauvaise configuration de la sécurité permet aux pirates d'accéder à des données ou à des
-fonctionnalités privées et peut entraîner une compromission complète du système.
+##### Contre mesure:
+1) Caddy:
+   Empêche le directory traversal
+2) Docker:
+   Même s'il y a un problème avec caddy, aucune information ne peut sortir des conteneurs docker. 
 
 #### CROSS-SITE REQUEST FORGERY (CSRF):
 
@@ -75,7 +80,10 @@ effectuer une action qu'il n'avait pas l'intention de faire. Un site Web tiers e
 contre laquelle un utilisateur est déjà authentifié (par exemple, sa banque). L'attaquant peut alors accéder aux
 fonctionnalités via le navigateur déjà authentifié de la victime. Les cibles incluent les applications Web telles que
 les médias sociaux, les clients de messagerie de navigateur, les services bancaires en ligne et les interfaces Web pour
-les périphériques réseau.
+les périphériques réseaux.
+
+##### Contre mesure:
+Nous utilisons un CORS (Cross-origin resource sharing) integrée directement dans le web service.
 
 ## Bonus: Compromettre le système d'un autre groupe
 
