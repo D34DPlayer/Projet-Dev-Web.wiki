@@ -127,5 +127,4 @@
     │       ├── ProductForm.spec.js
     │       └── ProductsAdmin.spec.js
     └── vue.config.js
-
 ```
