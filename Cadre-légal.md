@@ -10,7 +10,15 @@ normes de confidentialité et de sécurité, avec des pénalités pouvant attein
 
 
 ###
-Nous ne collectons que les données lier a un commentaire, c'est a dire le nom, prenom,
+Nous ne collectons que les données lier a un commentaire, c'est a dire le nom, prénom, l'adresse (optionnel), l'email, le téléphone (optionnel). ces informations nous permettent d'identifier une personne physique pour pouvoir la contacter plus tard.
+#### source et origine des donnée a caractère personnel:
+En principe les données que nous possédons provienne de vous, si vous ne voulez pas nous fournir les informations de téléphone ou d'adresse, vous pouvez les omettre.
+#### accès au donnée a caractère personnel:
+Vos données sont uniquement à usage interne.
+#### Durée de conservation des données
+Vos données ne sont pas enregistrer plus longtemps que le delay légal.
+
+
 
 ***
 ##### source:
