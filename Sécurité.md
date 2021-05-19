@@ -73,6 +73,14 @@ URL, les pirates peuvent la manipuler pour accéder aux données personnelles d'
 2) Docker:
    Même s'il y a un problème avec caddy, aucune information ne peut sortir des conteneurs docker. 
 
+#### SECURITY MISCONFIGURATION:
+
+Une mauvaise configuration de sécurité englobe plusieurs types de vulnérabilités toutes centrées sur un manque de
+maintenance ou un manque d'attention à la configuration de l'application Web. Une configuration sécurisée doit être
+définie et déployée pour l'application, les frameworks, le serveur d'applications, le serveur Web, le serveur de base de
+données et la plate-forme. Une mauvaise configuration de la sécurité permet aux pirates d'accéder à des données ou à des
+fonctionnalités privées et peut entraîner une compromission complète du système.
+
 #### CROSS-SITE REQUEST FORGERY (CSRF):
 
 La falsification de requête intersite (CSRF) est une attaque malveillante dans laquelle un utilisateur est amené à
@@ -80,10 +88,7 @@ effectuer une action qu'il n'avait pas l'intention de faire. Un site Web tiers e
 contre laquelle un utilisateur est déjà authentifié (par exemple, sa banque). L'attaquant peut alors accéder aux
 fonctionnalités via le navigateur déjà authentifié de la victime. Les cibles incluent les applications Web telles que
 les médias sociaux, les clients de messagerie de navigateur, les services bancaires en ligne et les interfaces Web pour
-les périphériques réseaux.
-
-##### Contre mesure:
-Nous utilisons un CORS (Cross-origin resource sharing) integrée directement dans le web service.
+les périphériques réseau.
 
 ## Bonus: Compromettre le système d'un autre groupe
 
