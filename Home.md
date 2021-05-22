@@ -13,7 +13,8 @@ Vidéo présentation : TODO
 
 ## Index
 
-- [R1. Description projet](/D34DPlayer/Projet-Dev-Web/wiki/Description-projet)
+- [R1. Description projet](/D34DPlayer/Projet-Dev-Web/wiki/Description)
+- [R1 + R17. Description client et intéractions](/D34DPlayer/Projet-Dev-Web/wiki/Client)
 - [R2. User Stories](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/User-Stories)
 - [R3. Justification Backend](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Justification-backend)
 - [R4. Justification Frontend](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Justification-frontend)
