@@ -1,40 +1,20 @@
-# Home
-* [Liens vers l'application](https://github.com/D34DPlayer/Projet-Dev-Web/wiki)
-* [Description](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Description)
-* [User Stories](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/User-Stories)
-* [Bonne Pratique](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Bonne-pratique)
-* [Arborescence](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Arborescence)
-
-# Technologies
-* [Front end](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilis%C3%A9es#frontend)
-* [Back end](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilis%C3%A9es#backend)
-* [Docker](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Docker)
-* [Diagramme de Classes](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-UML)
-* [Base de Donnée](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilis%C3%A9es#postgresql)
-* [API Rest](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilis%C3%A9es#fastapi)
-* [Organisation API](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Organisation-API)
-
-# Installation
-* [Développement](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Comment-installer#d%C3%A9veloppement)
-* [Base de Donnée](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Comment-installer#db)
-* [Production](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Comment-installer#production)
-
-# Liens Projet
-* [lien](https://github.com/D34DPlayer/Projet-Dev-Web/wiki#liens-utiles)
-
-# Utilisation GIT/Github
-* [Outils utilisés](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Utilisation-GitHub#outils-utilis%C3%A9s)
-* [Workflow](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Utilisation-GitHub#workflow)
-
-# Testing
-* [Backend](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing#backend)
-* [Frontend](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing#frontend)
-* [Automatisation](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing#automatisation)
-
-# Réference
-* [Réferences utilisées](https://github.com/D34DPlayer/Projet-Dev-Web/wiki#r%C3%A9ferences-utilis%C3%A9es)
-
-# Client
-* [Interactions Client](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Client)
-
-
+- [R0 + R11. Liens utiles](/D34DPlayer/Projet-Dev-Web/wiki#liens-utiles-r0--r11)
+- [R1. Description projet](/D34DPlayer/Projet-Dev-Web/wiki/Description)
+- [R1 + R17. Description client et intéractions](/D34DPlayer/Projet-Dev-Web/wiki/Client)
+- [R2. User Stories](/D34DPlayer/Projet-Dev-Web/wiki/User-Stories)
+- [R3. Justification Backend](/D34DPlayer/Projet-Dev-Web/wiki/Justification-backend)
+- [R4. Justification Frontend](/D34DPlayer/Projet-Dev-Web/wiki/Justification-frontend)
+- [R5. Architecture, fonctionnement et déploiement](/D34DPlayer/Projet-Dev-Web/wiki/Architecture,-fonctionnement-et-déploiement)
+- [R6. Diagramme UML](/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-UML)
+- [R7. Justification DB](/D34DPlayer/Projet-Dev-Web/wiki/Justification-DB)
+- [R8. Diagramme DB](/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-DB)
+- [R9. Documentation API](/D34DPlayer/Projet-Dev-Web/wiki/Documentation-API)
+- [R10. Comment installer](/D34DPlayer/Projet-Dev-Web/wiki/Comment-installer)
+- [R12. Utilisation GitHub](/D34DPlayer/Projet-Dev-Web/wiki/Utilisation-GitHub)
+- [R13. Testing](/D34DPlayer/Projet-Dev-Web/wiki/Testing)
+- [R14. Sécurité](/D34DPlayer/Projet-Dev-Web/wiki/Sécurité)
+- [R15. Aspects intéressants](/D34DPlayer/Projet-Dev-Web/wiki/Aspects-intéressants)
+- [R16. Références utilisées](/D34DPlayer/Projet-Dev-Web/wiki#r%C3%A9ferences-utilis%C3%A9es-r16)
+- [R18. Travail en équipe](/D34DPlayer/Projet-Dev-Web/wiki/Travail-en-equipe)
+- [R19. Cadre légal](/D34DPlayer/Projet-Dev-Web/wiki/Cadre-légal)
+- [R20. Conclusions personnelles](/D34DPlayer/Projet-Dev-Web/wiki/Conclusions-personnelles)
