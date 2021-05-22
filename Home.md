@@ -29,7 +29,7 @@ Vidéo présentation : TODO
 - [R14. Sécurité](/D34DPlayer/Projet-Dev-Web/wiki/Sécurité)
 - [R15. Aspects intéressants](/D34DPlayer/Projet-Dev-Web/wiki/Aspects-intéressants)
 - [R18. Travail en équipe](/D34DPlayer/Projet-Dev-Web/wiki/Travail-en-equipe)
-- [R19. Cadre légal](/D34DPlayer/Projet-Dev-Web/wiki/point-de-vue-legal)
+- [R19. Cadre légal](/D34DPlayer/Projet-Dev-Web/wiki/Cadre-legal)
 - [R20. Conclusions personnelles](/D34DPlayer/Projet-Dev-Web/wiki/Conclusions-personnelles)
 
 
