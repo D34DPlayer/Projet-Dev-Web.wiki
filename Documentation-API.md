@@ -1,3 +1,4 @@
+# [Documentation API](https://boucherie.tk/api/docs)
 # Organisation API
 Dans cette section, on regroupera les différentes fonctionnalités nécessaires sur l'API, avec l'US concernée, une description des input/output et avec déjà peut-être une route. Pour les input/output cf. [Diagramme UML](/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-UML)
 
