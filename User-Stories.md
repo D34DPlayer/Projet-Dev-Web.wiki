@@ -1,6 +1,6 @@
 # User Stories
 ## Types d'utilisateur
-- Propriétaire du site
+- Boucher
 - Clients
 ## User Stories triées
 1. [Serveur web](/D34DPlayer/Projet-Dev-Web/issues/11)
