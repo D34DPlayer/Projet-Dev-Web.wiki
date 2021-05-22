@@ -1,4 +1,4 @@
-## Liens utiles
+## Liens utiles (R0 + R11)
 Github : https://github.com/D34DPlayer/Projet-Dev-Web
 
 Wiki : https://github.com/D34DPlayer/Projet-Dev-Web/wiki
@@ -13,23 +13,26 @@ Vidéo présentation : TODO
 
 ## Index
 
-- [Description projet](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Description)
-- [Description client + interactions](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Client)
-- [User Stories triées](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/User-Stories)
-- [Arborescence](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Arborescence)
-- [Technologies utilisées](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilisées)
-- [Organisation API](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Organisation-API)
-- [Diagramme UML](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-UML)
-- [Diagramme DB](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-DB)
-- [Comment installer](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Comment-installer)
-- [Utilisation GitHub](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Utilisation-GitHub)
-- [Testing](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing)
-- [Sécurité](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/S%C3%A9curit%C3%A9)
-- [Travail en équipe](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Travail-en-equipe)
-- [Cadre légal](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/point-de-vue-legal)
+- [R1. Description projet](/D34DPlayer/Projet-Dev-Web/wiki/Description-projet)
+- [R2. User Stories](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/User-Stories)
+- [R3. Justification Backend](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Justification-backend)
+- [R4. Justification Frontend](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Justification-frontend)
+- [R5. Architecture, fonctionnement et déploiement](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Technologies-utilisées)
+- [R6. Diagramme UML](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-UML)
+- [R7. Justification DB](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Justification-DB)
+- [R8. Diagramme DB](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-DB)
+- [R9. Documentation API](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Documentation-API)
+- [R10. Comment installer](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Comment-installer)
+- [R12. Utilisation GitHub](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Utilisation-GitHub)
+- [R13. Testing](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Testing)
+- [R14. Sécurité](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Sécurité)
+- [R15. Aspects intéressants](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Aspects-intéressants)
+- [R18. Travail en équipe](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Travail-en-equipe)
+- [R19. Cadre légal](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/point-de-vue-legal)
+- [R20. Conclusions personnelles](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Conclusions-personnelles)
 
 
-## Réferences utilisées
+## Réferences utilisées (R16)
 
 - [Utilisation de FastAPI avec une base de donées et docker](https://ahmed-nafies.medium.com/fastapi-with-sqlalchemy-postgresql-and-alembic-and-of-course-docker-f2b7411ee396)
 - [Alembic](https://alembic.sqlalchemy.org/en/latest/)
