@@ -3,6 +3,9 @@
 - Convention FastAPI https://fastapi.tiangolo.com/features/
 - Convention Python https://pep8.org/
 
+- Les commentaires se feront en anglais.
+- Les variables, fonctions et classes seront nommées en anglais.
+
 ## Linter/Formatter
 
 Nous avons mis en place des linters et des formatters dans notre projet pour assurer l'uniformité de notre code. Il convient donc aux membres de l'équipe, avant chaque push, d’exécuter les commandes suivantes : 
