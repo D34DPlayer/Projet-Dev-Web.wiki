@@ -12,6 +12,31 @@ Service que les utilisateurs verront, il représente le site et fournira accès 
 ### Reverse Proxy
 Service qui sert de porte d'entrée à notre application, il nous permet d'avoir accès à l'API et le frontend sur le même port et de fournir l'HTTPS automatiquement avec l'aide de Let's Encrypt.
 # [Déploiement](/D34DPlayer/Projet-Dev-Web/wiki/Docker)
+# Connexion DB
+Pour que notre API parle avec notre DB on utilise [databases](https://pypi.org/project/databases/) avec [asyncpg](https://pypi.org/project/asyncpg/). La connexion se fait dans `/api/db.py` : 
+```py
+from databases import Database
+
+db = Database(os.environ["DATABASE_URL"])
+```
+Ensuite lorsque l'API se lance, on se connecte à la DB dans `/api/app.py` : 
+```
+@app.on_event("startup")
+async def startup():
+    exception = None
+    for retries in range(DB_RETRIES):  # We try several times in case the database is still starting...
+        try:
+            await db.connect()
+            break
+        except ConnectionRefusedError as e:
+            exception = e
+            backoff = 2**retries / 10
+            print(f"Couldn't connect to the database. Retrying in {backoff}s.")
+            await asyncio.sleep(backoff)
+    else:
+        raise exception
+```
+
 # Choix serveur
 Nous avons 3 possibilité pour héberger le site web:
 - VPS
@@ -25,7 +50,7 @@ Nous avons 3 possibilité pour héberger le site web:
 ### inconvenient:
 - souvent cher
 
-## herbergement local
+## hébergement local
 ### avantage:
 - moins cher que le vps
 ### inconvenient:
