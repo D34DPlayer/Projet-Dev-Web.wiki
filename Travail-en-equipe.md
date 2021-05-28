@@ -39,7 +39,7 @@ Une fois que le lint ne donnera plus d'erreurs les commits peuvent être push à
 ## Ce qui a marché
 - On a deux réunions hebdomadaires pendant lesquelles on décide les choix importants de l'application et on travaille ensemble, mais chacun sur les tâches qu'il s'est assigné.
 
-- On a fait des "polls" pour les choix des technologies, en argumentant en suite dans les reunions pour faire notre choix.
+- On a fait des "polls" pour les choix des technologies, en argumentant en suite dans les réunions pour faire notre choix.
 
 ## Ce qui n'a pas marché
 - On s'était divisés les "technologies" à apprendre, pour gagner du temps. Cependant, une fois le projet bien lancé on s'est tous retrouvés à faire un peu de tout. Et donc fallait donc nous documenter à côté, soit avoir l'aide et explications de celui qui l'avait fait.
