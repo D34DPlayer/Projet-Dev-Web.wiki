@@ -32,10 +32,11 @@ Une fois que le lint ne donnera plus d'erreurs les commits peuvent être push à
 ## Vuex
 * 10h39 - Carlos
 * 16h30 - Cyril
+* 12h33 - Mikael
 ## Components Vue
 * 31h28 - Carlos
 * 15h24 - Cyril
-* 29h50 - Mikael
+* 17h17 - Mikael
 ## Tâches Techniques
 ### SEO
 * 3h17 - Carlos
