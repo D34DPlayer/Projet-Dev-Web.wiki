@@ -1,26 +1,108 @@
-Le dossier principal contient les fichiers concernant le repository mais pas directement le code, càd la licence, le readme le gitignore et les images pour le wiki.
-À part ça, un dossier est dédié à chacun des services nécessaires pour le projet :
-- [web](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Arborescence#web) (Flask, interface frontend)
-- [api](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Arborescence#api) (FastAPI, api backend)
-- [caddy](https://github.com/D34DPlayer/Projet-Dev-Web/wiki/Arborescence#caddy) (caddy, reverse proxy)
-Et finalement on trouve les fichiers docker-compose, pour pouvoir mettre en place ces services en une seule commande et de façon consistante sur tous les environnements.
-
-## web
-- Dockerfile : mets en place une image pouvant tourner le service dans ce dossier.
-- templates : dossier contenant les fichiers HTML pour toutes les vues.
-- static : dossier contenant les fichiers statiques nécessaires pour le frontend (css, js, images...)
-- requirements.txt : contient une liste des packages nécessaires par l'application python dans ce dossier.
-- app.py : fichier principal du serveur web Flask, il aura juste a mettre en place les routes et fournir les pages HTML.
-
-## api
-- Dockerfile : mets en place une image pouvant tourner le service dans ce dossier.
-- requirements.txt : contient une liste des packages nécessaires par l'application python dans ce dossier.
-- alembic & alembic.ini : fichiers de configuration alembic.
-- app.py : définis l'application FastAPI, avec la configuration basique.
-- db.py : définis la connexion à la DB.
-- models.py : définis les tables de la base de données et des classes pour y faire des requêtes, cf. [Diagramme DB](/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-DB)
-- schemas.py : définis les structures pour les input/output de l'API, cf. [Diagramme UML](/D34DPlayer/Projet-Dev-Web/wiki/Diagramme-UML)
-- main.py : fichier principal du serveur web FastAPI, mettra en place les routes en se servant des structures des fichiers précédents.
-## caddy
-- Dockerfile : mets en place une image pouvant tourner le service dans ce dossier.
-- Caddyfile : fichier de configuration caddy.
+```
+├── .env.example  # Fichier exemple avec les variables ENV nécessaires au docker-compose.
+├── .github/workflows/CICD.yml  # Action GitHub testing + déploiement.
+├── LICENSE  # License du projet
+├── Makefile  # Makefile contenant des "raccourcis" pour des actions commmunes dans notre projet.
+├── api
+│   ├── Dockerfile  # Définition de l'image Docker API
+│   ├── alembic  # Là où les revisions alembic sont stockées
+│   ├── alembic.ini  # Configuration alembic
+│   ├── app.py  # Initialisation de l'app FastAPI
+│   ├── db.py  # Connexion à la DB
+│   ├── main.py  # Mise en place de l'app FastAPI + lancement
+│   ├── models.py  # Modèles DB pour SQLAlchemy et Alembic
+│   ├── requirements.txt  # Packages nécessaires à l'API
+│   ├── routers  # Dossier
+│   ├── schemas.py
+│   └── tests
+│       ├── api
+│       │   ├── conftest.py
+│       │   ├── test_contact.py
+│       │   ├── test_horaire.py
+│       │   ├── test_products.py
+│       │   ├── test_token.py
+│       │   └── test_users.py
+│       ├── test_schemas.py
+│       └── test_schemas_orm.py
+├── caddy
+│   ├── Caddyfile
+│   └── Dockerfile
+├── docker-compose.prod.yml
+├── docker-compose.test.yml
+├── docker-compose.yml
+├── images
+│   ├── maquette-detail-produit.png
+│   ├── maquette-liste-produits-admin.png
+│   ├── maquette-liste-produits.png
+│   └── maquette-panneau-admin.png
+└── web
+    ├── Dockerfile
+    ├── Dockerfile.dev
+    ├── README.md
+    ├── babel.config.js
+    ├── jest.config.js
+    ├── nginx.conf
+    ├── package-lock.json
+    ├── package.json
+    ├── public
+    │   ├── favicon.ico
+    │   └── index.html
+    ├── src
+    │   ├── App.vue
+    │   ├── app.scss
+    │   ├── assets
+    │   │   ├── imageNotFound.jpg
+    │   │   ├── list-icon.png
+    │   │   └── logo.png
+    │   ├── components
+    │   │   ├── AddImageForm.vue
+    │   │   ├── Carousel.vue
+    │   │   ├── ContactAdmin.vue
+    │   │   ├── ContactForm.vue
+    │   │   ├── Footer.vue
+    │   │   ├── HoraireForm.vue
+    │   │   ├── HoraireTimePicker.vue
+    │   │   ├── ItemList.vue
+    │   │   ├── NavBar.vue
+    │   │   ├── ProductForm.vue
+    │   │   ├── ProductsAdmin.vue
+    │   │   ├── UserForm.vue
+    │   │   └── UsersAdmin.vue
+    │   ├── main.js
+    │   ├── router
+    │   │   └── index.js
+    │   ├── store
+    │   │   ├── contact.js
+    │   │   ├── horaire.js
+    │   │   ├── index.js
+    │   │   ├── products.js
+    │   │   └── users.js
+    │   └── views
+    │       ├── About.vue
+    │       ├── Admin.vue
+    │       ├── Contact.vue
+    │       ├── Home.vue
+    │       ├── Login.vue
+    │       ├── Logout.vue
+    │       └── Products.vue
+    ├── tests
+    │   ├── e2e
+    │   │   ├── custom-assertions
+    │   │   │   └── elementCount.js
+    │   │   ├── custom-commands
+    │   │   │   ├── customExecute.js
+    │   │   │   ├── openHomepage.js
+    │   │   │   └── openHomepageClass.js
+    │   │   ├── globals.js
+    │   │   ├── page-objects
+    │   │   │   └── homepage.js
+    │   │   └── specs
+    │   │       ├── test-with-pageobjects.js
+    │   │       └── test.js
+    │   └── unit
+    │       ├── ItemList
+    │       │   └── ItemList.spec.js
+    │       ├── ProductForm.spec.js
+    │       └── ProductsAdmin.spec.js
+    └── vue.config.js
+```
