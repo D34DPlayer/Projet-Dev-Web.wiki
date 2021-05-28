@@ -5,11 +5,21 @@
 
 # Analyse du temps et travail effectué
 ## Tests Unitaires
+2h21 - Carlos
 ## Tests Intégration
+2h19 - Carlos
 ## Wiki
+19h23 - Carlos
 ## API
+9h02 - Carlos
 ## Vuex
+10h39 - Carlos
 ## Components Vue
+31h28 - Carlos
 ## Tâches Techniques
 ### SEO
+3h17 - Carlos
 ### Docker
+4h33 - Carlos
+### Formatter/Linter
+0h26 - Carlos
