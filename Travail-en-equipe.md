@@ -16,29 +16,33 @@ Une fois que le lint ne donnera plus d'erreurs les commits peuvent être push à
 
 # Analyse du temps et travail effectué
 ## Tests Unitaires
-4h21 - Carlos
-8h57 - Cyril
+* 4h21 - Carlos
+* 8h57 - Cyril
+* 17h42 - Mikael
 ## Tests Intégration
-2h19 - Carlos
+* 2h19 - Carlos
 ## Wiki
-21h40 - Carlos
-26h48 - Cyril
+* 21h40 - Carlos
+* 26h48 - Cyril
+* 6h16 - Mikael
 ## API
-9h02 - Carlos
-5h06 - Cyril
+* 9h02 - Carlos
+* 5h06 - Cyril
+* 0h56 - Mikael
 ## Vuex
-10h39 - Carlos
-16h30 - Cyril
+* 10h39 - Carlos
+* 16h30 - Cyril
 ## Components Vue
-31h28 - Carlos
-15h24 - Cyril
+* 31h28 - Carlos
+* 15h24 - Cyril
+* 29h50 - Mikael
 ## Tâches Techniques
 ### SEO
-3h17 - Carlos
+* 3h17 - Carlos
 ### Docker
-4h33 - Carlos
+* 4h33 - Carlos
 ### Formatter/Linter
-0h26 - Carlos
+* 0h26 - Carlos
 
 # Réflexion sur le travail
 ## Ce qui a marché
