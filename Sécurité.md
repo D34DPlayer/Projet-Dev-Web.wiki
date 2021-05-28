@@ -24,7 +24,7 @@ https://www.immuniweb.com/websec/boucherie.tk/Tb1YmP8e/
 ## Sécurité DB:
 
 - non accessible depuis l'extérieur, et la db est seulement accessible depuis le container api.
-- le mots de passe et le nom de l'utilisateur par default on bien été modifier.
+- le mots de passe et le nom de l'utilisateur par défaut on bien été modifier.
 
 
 ## Type de vulnérabilité:
@@ -36,7 +36,7 @@ le code d'application pour accéder ou corrompre le contenu de la base de donné
 
 ##### Contre mesure:
 
-Nous utilisons un ORM (sql alchemy) qui s'occupe de empécher les injections SQL.
+Nous utilisons un ORM (sql alchemy) qui s'occupe de empêcher les injections SQL.
 
 #### SCRIPTS CROSS SITE (XSS):
 
@@ -92,28 +92,28 @@ fonctionnalités via le navigateur déjà authentifié de la victime. Les cibles
 les médias sociaux, les clients de messagerie de navigateur, les services bancaires en ligne et les interfaces Web pour
 les périphériques réseau.
 
-### Les données à securiser
+### Les données à sécuriser
 - mots de passe utilisateur de la base de donnée
 - nom utilisateur de la base de donnée
-- les tokens
+- les tokens de session
 
 
 ## Bonus: Compromettre le système d'un autre groupe
 
-### Etape 1: vérification des ports
+### Étape 1: vérification des ports
 
 Tout d'abord, j'ai vérifier si certains ports étaient ouvert sur leur VPS à l'aide de nmap.<br>
 ![nmap](https://media.discordapp.net/attachments/807253327082684454/841786138070089728/hack-nmap.png)<br>
 On peut voir que le port `3306` est ouvert. Il s'agit du port par défaut de MySql.
 
-### Etape 2: trouver les identifiants de connexion
+### Étape 2: trouver les identifiants de connexion
 
 Pour trouver l'utilisateur et le mot de passe, j'ai été explorer leur GitHub. Après quelques recherches, j'ai trouvé
 dans le fichier [`.env`](https://github.com/sebastienvolont/DEVIII-Gestionnaire_de_bibliotheque/blob/main/projet/.env)
 l'url de connexion à la db, qui contient le nom d'utilisateur `root`. Malheureusement, je n'ai pas trouvé de mot de
 passe.
 
-### Etape 3: tentative de connexion
+### Étape 3: tentative de connexion
 
 Je me suis dit qu'avec un nom d'utilisateur aussi "basique", le mot de passe le serait aussi. J'ai donc essayé le mot de
 passe `root`. <br>
@@ -121,7 +121,7 @@ passe `root`. <br>
 ![password](https://cdn.discordapp.com/attachments/807253327082684454/841786139605467136/hack-password.png)<br>
 Et à ma grande stupéfaction, ... ça a fonctionné !
 
-### Etape 4: modification de la base de donnée
+### Étape 4: modification de la base de donnée
 
 Aucun droit n'était encodé pour l'utilisateur. Il était donc possible de modifier/supprimer des données dans la db.<br>
 ![ack](https://media.discordapp.net/attachments/807253327082684454/841786136669192223/hack-insertion.png)
