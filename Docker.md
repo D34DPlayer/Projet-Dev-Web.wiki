@@ -56,7 +56,7 @@ Semblable à l'environnement de testing, au lieu lancer l'application on se sert
 Semblable à l'environnement de testing, au lieu lancer le serveur web on se sert de jest pour effectuer les tests unitaires frontend
 
 ### E2E
-L'environnement end2end est déjè en place et utilise Nightwatch, mais pour le moment aucun test n'y a été rédigé.
+L'environnement end2end est déjà en place et utilise Nightwatch, mais pour le moment aucun test n'y a été rédigé.
 
 ## Fichier .env
 
