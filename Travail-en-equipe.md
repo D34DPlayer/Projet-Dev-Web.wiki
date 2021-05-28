@@ -16,11 +16,11 @@ Une fois que le lint ne donnera plus d'erreurs les commits peuvent être push à
 
 # Analyse du temps et travail effectué
 ## Tests Unitaires
-2h21 - Carlos
+4h21 - Carlos
 ## Tests Intégration
 2h19 - Carlos
 ## Wiki
-19h49 - Carlos
+17h49 - Carlos
 ## API
 9h02 - Carlos
 ## Vuex
@@ -34,3 +34,19 @@ Une fois que le lint ne donnera plus d'erreurs les commits peuvent être push à
 4h33 - Carlos
 ### Formatter/Linter
 0h26 - Carlos
+
+# Réflexion sur le travail
+## Ce qui a marché
+- On a deux réunions hebdomadaires pendant lesquelles on décide les choix importants de l'application et on travaille ensemble, mais chacun sur les tâches qu'il s'est assigné.
+
+- On a fait des "polls" pour les choix des technologies, en argumentant en suite dans les reunions pour faire notre choix.
+
+## Ce qui n'a pas marché
+- On s'était divisés les "technologies" à apprendre, pour gagner du temps. Cependant, une fois le projet bien lancé on s'est tous retrouvés à faire un peu de tout. Et donc fallait donc nous documenter à côté, soit avoir l'aide et explications de celui qui l'avait fait.
+
+- Pour les coachings, on a décidé que ce serait à celui qui le présente de le préparer et de lister les choses à présenter. Cependant, de part un manque d'organisation et le fait que les coachings touchaient souvent le travail de plusieurs personnes ceci n'a pas été possible.
+
+## Changements faits et envisagés
+- On s'est tous documentés sur les grandes technologies du projet, pour être le plus polyvalents possibles. On en a profité pour essayer de rester à jour sur les changements effectués par les autres et leur donner une "opinion externe" sur leur façon de faire ou des bugs qui auraient pu passer inaperçus.
+
+- Pour préparer les coachings, on faisait des réunions pour les préparer tous ensemble. Ceci été plus lourd niveau temps mais a permis d'avoir des meilleurs résultats. Le responsable devait quand-même faire la liste des choses à préparer pendant les réunion et de s'assurer que le coaching était prêt.
