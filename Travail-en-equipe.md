@@ -20,7 +20,7 @@ Une fois que le lint ne donnera plus d'erreurs les commits peuvent être push à
 ## Tests Intégration
 2h19 - Carlos
 ## Wiki
-17h49 - Carlos
+21h40 - Carlos
 ## API
 9h02 - Carlos
 ## Vuex
