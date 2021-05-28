@@ -1,6 +1,6 @@
 ## Outils utilisés
 - Github Desktop : GUI pour interagir avec un repository git, permet de faire une grosse partie de ce qui peut être fait avec git : commit, push, pull, créer branche, déplacer les modifications en cours d'une branche à une autre, merge lorsqu'il y a conflit...
-- git cli : Pour les quelques actions qui ne peuvent pas être éffectués via le GUI : rollback un commit, rebase une branche, cherrypick une pull request.
+- git cli : Pour les quelques actions qui ne peuvent pas être effectués via le GUI : rollback un commit, rebase une branche, cherrypick une pull request.
 
 ## Workflow
 Les technical tasks ont été coupés au minimum pour minimiser le temps qu'elles mettront à être faites et donc minimiser la quantité de merge à faire avec les fonctionnalités ajoutées entre temps.
