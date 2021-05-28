@@ -3,6 +3,14 @@
 - Convention FastAPI https://fastapi.tiangolo.com/features/
 - Convention Python https://pep8.org/
 
+## Linter/Formatter
+
+Nous avons mis en place des linters et des formatters dans notre projet pour assurer l'uniformité de notre code. Il convient donc aux membres de l'équipe, avant chaque push, d’exécuter les commandes suivantes : 
+- `make format` (Black & EsLint) : Ils vont s'occuper des petites inconsistances dans les fichiers modifiés, tel que les espaces ou lignes trop longues.
+- `make lint` (Flake8 & EsLint) : Ils ne vont pas réparer les erreurs eux-mêmes, mais vont montrer où il se trouvent. Ceci est utile pour les erreurs plus "complexes" ou même certaines de logique, qui demandent des changements du programmeur pour être réparées.
+
+Une fois que le lint ne donnera plus d'erreurs les commits peuvent être push à l'origine.
+
 # Analyse du temps et travail effectué
 ## Tests Unitaires
 2h21 - Carlos
