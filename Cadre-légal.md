@@ -1,5 +1,3 @@
-Notre site n'enregistre aucune donnée des utilisateurs
-
 ### Qu'est-ce que le RGPD?
 
 Le règlement général sur la protection des données (RGPD) est la loi sur la confidentialité et la sécurité la plus

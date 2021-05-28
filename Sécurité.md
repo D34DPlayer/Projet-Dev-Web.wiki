@@ -24,6 +24,8 @@ https://www.immuniweb.com/websec/boucherie.tk/Tb1YmP8e/
 ## Sécurité DB:
 
 - non accessible depuis l'extérieur, et la db est seulement accessible depuis le container api.
+- le mots de passe et le nom de l'utilisateur par default on bien été modifier.
+
 
 ## Type de vulnérabilité:
 
