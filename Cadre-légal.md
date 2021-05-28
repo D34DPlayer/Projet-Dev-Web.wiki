@@ -8,16 +8,16 @@ normes de confidentialité et de sécurité, avec des pénalités pouvant attein
 
 ### Donnée
 
-Nous ne collectons que les données lier a un commentaire, c'est a dire le nom, prénom, l'adresse (optionnel), l'email,
-le téléphone (optionnel). ces informations nous permettent d'identifier une personne physique pour pouvoir la contacter
+Nous ne collectons que les données liées a un commentaire, c'est à dire le nom, prénom, l'adresse (optionnel), l'email,
+le téléphone (optionnel). Ces informations nous permettent d'identifier une personne physique pour pouvoir la contacter
 plus tard.
 
-#### source et origine des donnée a caractère personnel:
+#### source et origine des données à caractère personnel:
 
-En principe les données que nous possédons provienne de vous, si vous ne voulez pas nous fournir les informations de
+En principe les données que nous possédons proviennent de vous, si vous ne voulez pas nous fournir les informations de
 téléphone ou d'adresse, vous pouvez les omettre.
 
-#### accès au donnée a caractère personnel:
+#### accès au donnée à caractère personnel:
 
 Vos données sont uniquement à usage interne.
 
@@ -26,8 +26,8 @@ Vos données sont uniquement à usage interne.
 Vos données ne sont pas enregistrer plus longtemps que le délai légal.
 
 ### Cookies
-Notre site n'as pas besoin de bannière pour les cookies car nous ne récoltons aucune donnée des utilisateurs.
-on ne possède pas de donnée analytique ni de traqueur.
+Notre site n'a pas besoin de bannière pour les cookies car nous ne récoltons aucune donnée des utilisateurs.
+Nous n'avons pas mis en place pas de données analytiques ni de traqueurs.
 
 ***
 
