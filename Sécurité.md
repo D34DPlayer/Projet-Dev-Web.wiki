@@ -92,6 +92,12 @@ fonctionnalités via le navigateur déjà authentifié de la victime. Les cibles
 les médias sociaux, les clients de messagerie de navigateur, les services bancaires en ligne et les interfaces Web pour
 les périphériques réseau.
 
+### Les données à securiser
+- mots de passe utilisateur de la base de donnée
+- nom utilisateur de la base de donnée
+- les tokens
+
+
 ## Bonus: Compromettre le système d'un autre groupe
 
 ### Etape 1: vérification des ports
